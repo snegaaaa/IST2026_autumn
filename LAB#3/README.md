@@ -16,15 +16,13 @@
 
 ## Данные
 
-Наборы данных не хранятся в репозитории (они большие и общедоступные).
-Скачайте их с [LIBSVM datasets](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary.html)
-и положите в папку `data/`:
+Три набора из [LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary.html) уже лежат в [папке `data/`](data/). Запускайте ноутбук из папки `LAB#3`. Распаковывать файлы `.bz2` не нужно.
 
-```
-data/w8a.txt              # w8a
-data/gisette_scale.bz2    # gisette
-data/real-sim.bz2         # real-sim
-```
+| Файл | Источник |
+|---|---|
+| [w8a.txt](data/w8a.txt) | [w8a](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary.html#w8a), John C. Platt (1998). К имени файла добавлено расширение `.txt`. |
+| [gisette_scale.bz2](data/gisette_scale.bz2) | I. Guyon, S. Gunn, A. Ben-Hur, G. Dror (2004). [Gisette, UCI](https://doi.org/10.24432/C5HP5B), [CC BY 4.0](https://creativecommons.org/licenses/by/4.0/). В [версии LIBSVM](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary.html#gisette) признаки масштабированы до диапазона от −1 до 1. |
+| [real-sim.bz2](data/real-sim.bz2) | [Real vs. Simulated](https://www.csie.ntu.edu.tw/~cjlin/libsvmtools/datasets/binary.html#real-sim), Andrew McCallum. Данные подготовил Vikas Sindhwani для проекта SVMlin. |
 
 ## Запуск
 

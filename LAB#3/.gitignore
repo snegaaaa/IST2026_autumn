@@ -6,5 +6,8 @@ __pycache__/
 # Jupyter autosaves
 .ipynb_checkpoints/
 
-# Public LIBSVM datasets (large, downloadable) - see README
-data/
+# Track only the three LIBSVM datasets used by the notebook.
+/data/*
+!/data/w8a.txt
+!/data/gisette_scale.bz2
+!/data/real-sim.bz2
